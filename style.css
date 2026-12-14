@@ -1,0 +1,67 @@
+
+    :root {
+      --pride: linear-gradient(90deg, #E40303, #FF8C00, #FFED00, #008026, #24408E, #732982);
+      --purple: #732982;
+      --blue: #24408E;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+    body { background: #c3d9f1; color: #222; line-height: 1.6; }
+
+    /* Top Pride Line & Header */
+    .pride-line { height: 6px; background: var(--pride); }
+    header {
+      background: linear-gradient(135deg, #1d1a39, var(--purple));
+      color: rgb(168, 213, 243);
+      text-align: center;
+      padding: 50px 20px;
+    }
+    header p { opacity: 0.9; font-size: 14px; margin-top: 5px; }
+
+    /* Nav */
+    nav {
+      background: #1d1a39;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 12px;
+      position: sticky;
+      top: 0;
+    }
+    nav a { color: rgb(187, 218, 243); text-decoration: none; font-size: 14px; font-weight: 600; }
+    nav a:hover { color: #F5A9B8; }
+
+    /* Container & 2-Column Grid */
+    .container { max-width: 1000px; margin: 30px auto; padding: 0 20px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 20px; margin-top: 20px; }
+
+    /* Cards */
+    .card {
+      background: rgb(203, 228, 248);
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+      border-top: 4px solid var(--purple);
+    }
+    .card h2, .card h3 { color: var(--purple); margin-bottom: 10px; font-size: 18px; }
+    .card p { font-size: 14px; color: #555; margin-bottom: 10px; }
+    .card a { color: var(--blue); font-weight: bold; text-decoration: none; }
+
+    /* Color Swatches */
+    .swatches { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 10px; }
+    .swatch {
+      padding: 12px 5px;
+      border-radius: 8px;
+      color: white;
+      text-align: center;
+      font-size: 12px;
+      font-weight: bold;
+      text-shadow: 0 1px 2px rgba(0,0,0,0.5);
+    }
+
+    /* Simple Table */
+    table { width: 100%; border-collapse: collapse; font-size: 13px; margin-top: 10px; }
+    th, td { padding: 8px; border-bottom: 1px solid #eee; text-align: left; }
+    th { background: #f3effb; color: var(--purple); }
+
+    footer { text-align: center; padding: 20px; font-size: 13px; color: #666; margin-top: 30px; }

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Lacon, Shane Jelleca D. | Portfolio</title>
+  <style>
+    :root {
+      --pride: linear-gradient(90deg, #f52cda, #17db38, #2c48e9, #fa797f, #7fa0fa, #ee6a36);
+      --purple: #534bbb;
+      --blue: #a51992;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+    body { background: #1a7571; color: #222; line-height: 1.6; }
+
+    /* Top Pride Line & Header */
+    .pride-line { height: 6px; background: var(--pride); }
+    header {
+      background: linear-gradient(135deg, #1d1a39, var(--purple));
+      color: rgb(65, 255, 239);
+      text-align: center;
+      padding: 50px 20px;
+    }
+    header p { opacity: 0.9; font-size: 14px; margin-top: 5px; }
+
+    /* Nav */
+    nav {
+      background: #1d1a39;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 12px;
+      position: sticky;
+      top: 0;
+    }
+    nav a { color: rgb(88, 223, 247); text-decoration: none; font-size: 14px; font-weight: 600; }
+    nav a:hover { color: #ff355e; }
+
+    /* Container & 2-Column Grid */
+    .container { max-width: 1000px; margin: 30px auto; padding: 0 20px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 20px; margin-top: 20px; }
+
+    /* Cards */
+    .card {
+      background: rgb(250, 245, 182);
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+      border-top: 4px solid var(--purple);
+    }
+    .card h2, .card h3 { color: var(--purple); margin-bottom: 10px; font-size: 18px; }
+    .card p { font-size: 14px; color: #555; margin-bottom: 10px; }
+    .card a { color: var(--blue); font-weight: bold; text-decoration: none; }
+
+    /* Color Swatches */
+    .swatches { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 10px; }
+    .swatch {
+      padding: 12px 5px;
+      border-radius: 8px;
+      color: rgb(237, 247, 148);
+      text-align: center;
+      font-size: 12px;
+      font-weight: bold;
+      text-shadow: 0 1px 2px rgba(0,0,0,0.5);
+    }
+
+    /* Simple Table */
+    table { width: 100%; border-collapse: collapse; font-size: 13px; margin-top: 10px; }
+    th, td { padding: 8px; border-bottom: 1px solid #94dafa; text-align: left; }
+    th { background: #c4aef0; color: var(--purple); }
+
+    footer { text-align: center; padding: 20px; font-size: 13px; color: #666; margin-top: 30px; }
+  </style>
+</head>
+<body>
+
+  <div class="pride-line"></div>
+
+  <header>
+    <h1>Shane Jelleca D. Lacon</h1>
+    <p>BSOA Student — Northwest Samar State University (NwSSU)</p>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="https://www.facebook.com/share/v/1AM3Yxeips/" target="_blank">Exercise 1</a>
+    <a href="index. 1.html">Exercise 2</a>
+    <a href="index. 2.html">Exercise 3</a>
+    <a href="index. 3.html">Exercise 4</a>
+    <a href="index. 4.html">Exercise 5</a>
+    <a href="index (5).html">Exercise 6</a>
+    <a href="index. 6.html">Exercise 7</a>
+    <a href="index. 7 (1).html">Exercise 8</a>
+    
+  </nav>
+
+  <div class="container">
+
+    <!-- About Me -->
+    <div class="card" id="about" style="border-top-color: #5BCEFA;">
+      <h2>About Me</h2>
+      <p>Hi everyone!</p>
+      <p>I am a college student of a Bachelor of Science in Office Administration. As a student, I am eager
+        to learn new things, develop my skills and gain knowledge that I can use in my future career.</p>
+      <p>My gaol is to finish my studies and make my family proud and build a better future for myself.</p>
+    </div>
+
+    <!-- Exercises Grid -->
+    <div class="grid" id="exercises">
+      <div class="card" style="border-top-color: #021f7c;">
+        <h3>Ex 1: Self Introduction</h3>
+        <p>Video submission shared on Facebook.</p>
+        <a href="https://www.facebook.com/share/v/1AM3Yxeips/" target="_blank">Watch Video →</a>
+      </div>
+
+      <div class="card" style="border-top-color: #fd1ff2;">
+        <h3>Ex 2: Headings and Paragraph</h3>
+        <p>Employment Status of Working Age Residents of Brgy. Dagum, Calbayog City.</p>
+        <a href="index. 1.html">Open File →</a>
+      </div>
+
+      <div class="card" style="border-top-color: #ee1c26;">
+        <h3>Ex 3: Formatted Text</h3>
+        <p>Practiced HTML tags like <code>&lt;mark&gt;</code>, <code>&lt;ins&gt;</code>, <code>&lt;del&gt;</code>, and <code>&lt;abbr&gt;</code> on OSH text.</p>
+        <a href="index. 2.html">Open File →</a>
+      </div>
+
+      <div class="card" style="border-top-color: #41be66;">
+        <h3>Ex 4: Music &amp; Video</h3>
+        <p>Multimedia feature using <b>Elvis Presley</b> — <i>Can't help falling in love</i>.</p>
+        <img src="Elvis_Presley.webp" height="90">
+        <img src="elvis presley.webp" height="90">
+        <img src="elvis.webp" height="90">
+        <a href="index. 3.html">Open File →</a>
+      </div>
+
+      <div class="card" style="border-top-color: #fdcd4a;">
+        <h3>Ex 5: My Daily Personal Schedule</h3>
+        <p>A structured form showing how I manage my time and daily activities.</p>
+        <a href="index. 4.html">Open File →</a>
+      </div>
+
+      <div class="card" style="border-top-color: #731086;">
+        <h3>Ex 6: HTML Forms</h3>
+        <p>A public form from google.</p>
+        <a href="index (5).html">Open File →</a>
+      </div>
+    </div>
+
+    <!-- Bottom Grid: Schedule & LGBTQIA+ Color Sample -->
+    <div class="grid">
+      <div class="card" id="schedule">
+        <h3>Ex 7: CSS Colors</h3>
+            <p>
+             It taught me how to make colors with visual studio using html and css.
+            </p>
+        
+                <a href="index. 6.html">Open File →</a>
+
+      </div>
+
+      <div class="card" id="colors">
+            <h2>Exercise 8: CSS Text</h2>
+
+            <p>
+                This exercise taught me how to apply colors, tables and others using html and css.
+            </p>
+            <a href="index. 7 (1).html">Open File →</a>
+
+
+          </div>
+          <div class="card" style="border-top-color: #1dee9e;">
+          <h3>Reflection</h3>
+          <p>Taking Web Design as a subject has been a meaningful and interesting learning experience for me.
+            Throughout this subject, I learned the basics of HTML and CSS, including how to create web pages. 
+            Every activity gave me an opportunity to practice and understand how websites are created. Although some lessons
+            were difficult or challenging especially when there is errors in my codes, I learned that making mistakes
+            is part of the learning process.
+          </p>
+</div>
+
+      </div>
+    </div>
+
+  </div>
+ 
+  <footer>
+    Lacon, Shane Jelleca D. — Web Development Portfolio
+  </footer>
+
+</body>
